@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.alokraj_dev07.twa",
+        "sha256_cert_fingerprints": ["E2:F2:14:9D:1A:CB:F3:89:4A:4B:DD:17:C5:C8:5D:9D:AE:92:D0:2F:E6:2A:7F:68:D4:0C:5A:6A:EB:15:AC:68"]
+      }
+    }]
